@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тест Tailwind CDN</title>
+  <!-- Tailwind CSS через CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Дополнительные стили если нужно */
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-pink-50 to-purple-100 p-8">
+  <div class="max-w-4xl mx-auto">
+    <h1 class="text-4xl font-bold text-center text-pink-600 mb-8">
+      🎂 CakeShop - Тест Tailwind CDN
+    </h1>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+      <div class="bg-white p-6 rounded-xl shadow-lg">
+        <div class="text-4xl mb-4">🍰</div>
+        <h3 class="text-xl font-bold mb-2">Шоколадный рай</h3>
+        <p class="text-gray-600 mb-4">Нежный шоколадный бисквит</p>
+        <div class="flex justify-between items-center">
+          <span class="text-2xl font-bold text-pink-600">1 890 ₽</span>
+          <button class="px-4 py-2 bg-pink-500 text-white rounded-lg">
+            В корзину
+          </button>
+        </div>
+      </div>
+      
+      <div class="bg-white p-6 rounded-xl shadow-lg">
+        <div class="text-4xl mb-4">🎂</div>
+        <h3 class="text-xl font-bold mb-2">Фруктовый торт</h3>
+        <p class="text-gray-600 mb-4">Свежие фрукты</p>
+        <div class="flex justify-between items-center">
+          <span class="text-2xl font-bold text-pink-600">2 150 ₽</span>
+          <button class="px-4 py-2 bg-pink-500 text-white rounded-lg">
+            В корзину
+          </button>
+        </div>
+      </div>
+      
+      <div class="bg-white p-6 rounded-xl shadow-lg">
+        <div class="text-4xl mb-4">🍩</div>
+        <h3 class="text-xl font-bold mb-2">Красный бархат</h3>
+        <p class="text-gray-600 mb-4">С крем-чизом</p>
+        <div class="flex justify-between items-center">
+          <span class="text-2xl font-bold text-pink-600">2 450 ₽</span>
+          <button class="px-4 py-2 bg-pink-500 text-white rounded-lg">
+            В корзину
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="text-center">
+      <p class="text-gray-700">Если вы видите стилизованные карточки, Tailwind работает через CDN!</p>
+    </div>
+  </div>
+</body>
+</html>
